@@ -1,0 +1,102 @@
+{
+ "title": "Rhythmic Filtration",
+ "logo": "logo-17d0fe88.png",
+ "logoAnim": "logo-2b1fdc17.svg",
+ "tracks": [
+  {
+   "title": "At The End Of All Things",
+   "artist": "Scott Buckley",
+   "file": "../music-128k/at-the-end-of-all-things.mp3"
+  },
+  {
+   "title": "Cirrus",
+   "artist": "Scott Buckley",
+   "file": "../music-128k/cirrus.mp3"
+  },
+  {
+   "title": "Effervescence",
+   "artist": "Scott Buckley",
+   "file": "../music-128k/effervescence.mp3"
+  },
+  {
+   "title": "Ephemera",
+   "artist": "Scott Buckley",
+   "file": "../music-128k/ephemera.mp3"
+  },
+  {
+   "title": "Golden Hour",
+   "artist": "Scott Buckley",
+   "file": "../music-128k/golden-hour.mp3"
+  },
+  {
+   "title": "Meanwhile",
+   "artist": "Scott Buckley",
+   "file": "../music-128k/meanwhile.mp3"
+  },
+  {
+   "title": "The Restoration",
+   "artist": "Scott Buckley",
+   "file": "../music-128k/the-restoration.mp3"
+  },
+  {
+   "title": "Permafrost",
+   "artist": "Scott Buckley",
+   "file": "../music-128k/permafrost.mp3"
+  },
+  {
+   "title": "Petrichor",
+   "artist": "Scott Buckley",
+   "file": "../music-128k/petrichor.mp3"
+  },
+  {
+   "title": "Cobalt",
+   "artist": "Scott Buckley",
+   "file": "../music-128k/cobalt.mp3"
+  },
+  {
+   "title": "Life Is",
+   "artist": "Scott Buckley",
+   "file": "../music-128k/life-is.mp3"
+  },
+  {
+   "title": "She Moved Mountains",
+   "artist": "Scott Buckley",
+   "file": "../music-128k/she-moved-mountains.mp3"
+  },
+  {
+   "title": "Skyward",
+   "artist": "Scott Buckley",
+   "file": "../music-128k/skyward.mp3"
+  },
+  {
+   "title": "Sleep",
+   "artist": "Scott Buckley",
+   "file": "../music-128k/sleep.mp3"
+  },
+  {
+   "title": "Unraveling",
+   "artist": "Scott Buckley",
+   "file": "../music-128k/unraveling.mp3"
+  },
+  {
+   "title": "Lofi Beat",
+   "artist": "Zephira Music",
+   "file": "../music-128k/zephiramusic-lofi-beat-613823.mp3"
+  },
+  {
+   "title": "Lofi Chill",
+   "artist": "Zephira Music",
+   "file": "../music-128k/zephiramusic-lofi-chill-612445.mp3"
+  },
+  {
+   "title": "Tokyo Lofi",
+   "artist": "Zephira Music",
+   "file": "../music-128k/zephiramusic-tokyo-lofi-604786.mp3"
+  },
+  {
+   "title": "Vintage Lofi",
+   "artist": "Zephira Music",
+   "file": "../music-128k/zephiramusic-vintage-lofi-612037.mp3"
+  }
+ ]
+}
